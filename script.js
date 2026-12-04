@@ -565,7 +565,10 @@ function parseHashRoute() {
 function initTheme() {
   const saved = localStorage.getItem("ukm_theme");
   const toggleBtn = document.getElementById("theme-toggle");
-  if (saved === "dark") {
+  if (saved === "light") {
+    document.documentElement.removeAttribute("data-theme");
+    if (toggleBtn) toggleBtn.textContent = "🌙";
+  } else {
     document.documentElement.setAttribute("data-theme", "dark");
     if (toggleBtn) toggleBtn.textContent = "☀️";
   }
