@@ -395,6 +395,11 @@ a:hover {
   box-shadow: var(--shadow-sm);
 }
 
+.card > p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
 .section-header {
   display: flex;
   align-items: baseline;
@@ -489,6 +494,8 @@ a:hover {
   margin: 0;
   font-size: 0.9rem;
   color: var(--text-secondary);
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 .tag-row {
@@ -557,6 +564,12 @@ a:hover {
   font-size: 0.88rem;
   color: var(--text-secondary);
   margin: 0;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+#panel-contact .timeline-desc {
+  text-align: left;
 }
 
 /* Citation Bar Chart */
@@ -766,6 +779,11 @@ a:hover {
 
 .compact-list li {
   margin-bottom: 0.42rem;
+}
+
+ol.compact-list li {
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 .course-grid-list {
