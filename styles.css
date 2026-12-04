@@ -768,6 +768,17 @@ a:hover {
   margin-bottom: 0.42rem;
 }
 
+.course-grid-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.75rem;
+  row-gap: 0.45rem;
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
 .footer {
   text-align: center;
   padding: 1.5rem 1rem 2.5rem;
@@ -797,7 +808,8 @@ a:hover {
     justify-content: center;
   }
   .pillars-grid,
-  .two-col-list {
+  .two-col-list,
+  .course-grid-list {
     grid-template-columns: 1fr;
   }
   .card {
